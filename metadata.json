@@ -1,0 +1,6 @@
+{
+  "name": "QueueHub",
+  "description": "AI-Powered Universal Queue Management System. View wait times, get AI queue recommendations, join remotely, and manage service counters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
